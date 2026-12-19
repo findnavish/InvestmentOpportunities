@@ -8,14 +8,14 @@ hide:
 !!! danger "Model output, not investment advice"
     These are **rule-based signals for a paper (simulated) portfolio**, generated automatically from public, possibly delayed data. They do not account for your objectives, taxes, liquidity or risk tolerance, and they can be wrong. Nothing here is a recommendation to buy or sell securities. Consult a licensed adviser before investing.
 
-**Last updated:** 2026-12-18 22:49 UTC (Fri Dec 18, 05:49 PM ET) · refreshes hourly · weekly model inputs as of 2026-10-02
-**Markets:** NYSE/Nasdaq 🔴 closed (Fri 17:49) · Tokyo 🔴 closed (Sat 07:49) · Korea 🔴 closed (Sat 07:49) · Hong Kong 🔴 closed (Sat 06:49) · Xetra 🔴 closed (Fri 23:49) · Euronext Amsterdam 🔴 closed (Fri 23:49)
+**Last updated:** 2026-12-19 02:13 UTC (Fri Dec 18, 09:13 PM ET) · refreshes hourly · weekly model inputs as of 2026-10-02
+**Markets:** NYSE/Nasdaq 🔴 closed (Fri 21:13) · Tokyo 🔴 closed (Sat 11:13) · Korea 🔴 closed (Sat 11:13) · Hong Kong 🔴 closed (Sat 10:13) · Xetra 🔴 closed (Sat 03:13) · Euronext Amsterdam 🔴 closed (Sat 03:13)
 
 ## Portfolio snapshot
 
 | NAV | Cash | Invested | Return since inception | SOXX since inception | Regime (SOXX vs 200-day) | Equity budget |
 |---|---|---|---|---|---|---|
-| **$837,340** | $323,969 (39%) | $513,371 (61%) | -16.27% | -73.73% | 🔴 Risk-off (-8.5%) | 60% |
+| **$837,340** | $323,969 (39%) | $513,371 (61%) | -16.27% | -73.73% | 🔴 Risk-off (-8.4%) | 60% |
 
 Inception 2026-09-24 08:59 UTC with $1,000,000 of paper cash. **Scaling quantities:** multiply by (your capital ÷ $837,340), then round to board lots (Tokyo 100 shares, Hong Kong/SMIC 500).
 
