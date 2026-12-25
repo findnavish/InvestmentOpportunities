@@ -8,16 +8,16 @@ hide:
 !!! danger "Model output, not investment advice"
     These are **rule-based signals for a paper (simulated) portfolio**, generated automatically from public, possibly delayed data. They do not account for your objectives, taxes, liquidity or risk tolerance, and they can be wrong. Nothing here is a recommendation to buy or sell securities. Consult a licensed adviser before investing.
 
-**Last updated:** 2026-12-25 10:35 UTC (Fri Dec 25, 05:35 AM ET) · refreshes hourly · weekly model inputs as of 2026-10-02
-**Markets:** NYSE/Nasdaq 🔴 closed (Fri 05:35) · Tokyo 🔴 closed (Fri 19:35) · Korea 🔴 closed (Fri 19:35) · Hong Kong 🔴 closed (Fri 18:35) · Xetra 🔴 closed (Fri 11:35) · Euronext Amsterdam 🔴 closed (Fri 11:35)
+**Last updated:** 2026-12-25 22:56 UTC (Fri Dec 25, 05:56 PM ET) · refreshes hourly · weekly model inputs as of 2026-10-02
+**Markets:** NYSE/Nasdaq 🔴 closed (Fri 17:56) · Tokyo 🔴 closed (Sat 07:56) · Korea 🔴 closed (Sat 07:56) · Hong Kong 🔴 closed (Sat 06:56) · Xetra 🔴 closed (Fri 23:56) · Euronext Amsterdam 🔴 closed (Fri 23:56)
 
 ## Portfolio snapshot
 
 | NAV | Cash | Invested | Return since inception | SOXX since inception | Regime (SOXX vs 200-day) | Equity budget |
 |---|---|---|---|---|---|---|
-| **$819,256** | $329,691 (40%) | $489,565 (60%) | -18.07% | -74.94% | 🔴 Risk-off (-13.1%) | 60% |
+| **$819,315** | $329,691 (40%) | $489,624 (60%) | -18.07% | -74.94% | 🔴 Risk-off (-13.1%) | 60% |
 
-Inception 2026-09-24 08:59 UTC with $1,000,000 of paper cash. **Scaling quantities:** multiply by (your capital ÷ $819,256), then round to board lots (Tokyo 100 shares, Hong Kong/SMIC 500).
+Inception 2026-09-24 08:59 UTC with $1,000,000 of paper cash. **Scaling quantities:** multiply by (your capital ÷ $819,315), then round to board lots (Tokyo 100 shares, Hong Kong/SMIC 500).
 
 <canvas id="navChart" height="90"></canvas>
 
@@ -27,9 +27,9 @@ Inception 2026-09-24 08:59 UTC with $1,000,000 of paper cash. **Scaling quantiti
 
 | Action | Name | Qty (shares) | Price (local) | Value (USD) | Status | Key drivers |
 |---|---|--:|--:|--:|---|---|
-| TRIM | **LRCX**<br><small>Lam Research</small> | 39 | 179.21 USD | $6,989 | Queued · NYSE/Nasdaq closed | analyst α +0.41 · trend -0.21 |
-| ADD | **ASX**<br><small>ASE Technology</small> | 211 | 30.98 USD | $6,537 | Queued · NYSE/Nasdaq closed | momentum +0.41 · quality -0.28 · ⚠️ rich valuation |
-| TRIM | **ASML**<br><small>ASML Holding</small> | 3 | 1,345.50 USD | $4,036 | Queued · NYSE/Nasdaq closed | analyst α -0.19 · quality +0.18 |
+| TRIM | **LRCX**<br><small>Lam Research</small> | 40 | 179.21 USD | $7,168 | Queued · NYSE/Nasdaq closed | analyst α +0.41 · trend -0.21 |
+| ADD | **ASX**<br><small>ASE Technology</small> | 202 | 30.98 USD | $6,258 | Queued · NYSE/Nasdaq closed | momentum +0.41 · quality -0.28 · ⚠️ rich valuation |
+| TRIM | **Tokyo Electron**<br><small>8035.T</small> | 100 | 8,027 JPY | $4,961 | Queued · Tokyo closed | analyst α +0.19 · quality -0.18 |
 
 </div>
 
@@ -43,36 +43,36 @@ Sorted by score. **Weight** = current → target share of NAV. **Key drivers** =
 
 | Rating | Score | Name | Price | Analyst upside | De-biased α | 12-1 mom | vs 200DMA | RSI | Quality z | Weight | Order | Key drivers |
 |---|--:|---|--:|--:|--:|--:|--:|--:|--:|--:|---|---|
-| 🟢🟢 Strong Buy | +3.03 | **MU**<br><small>Micron Technology</small> | 760.88 USD | +100% | +6.3% | +110% | -6% | 50 | +0.12 | 8.5% → 9.3% | – | momentum +0.53 · analyst α +0.23 · ⚠️ cycle-peak P/E |
-| 🟢🟢 Strong Buy | +2.04 | **SK hynix**<br><small>000660.KS</small> | 1,183,000 KRW | – | +0.0% | +90% | -23% | 47 | +0.62 | 5.2% → 6.0% | – | momentum +0.35 · quality +0.33 · ⚠️ cycle-peak P/E, high σ(e) |
-| 🟢🟢 Strong Buy | +1.35 | **NVDA**<br><small>NVIDIA</small> | 141.83 USD | +131% | +14.1% | -18% | -28% | 47 | +0.47 | 6.7% → 6.6% | – | analyst α +0.66 · momentum -0.35 |
-| 🟢🟢 Strong Buy | +1.17 | **AMAT**<br><small>Applied Materials</small> | 297.59 USD | +115% | +10.7% | +20% | -33% | 42 | +0.03 | 5.2% → 4.9% | – | analyst α +0.48 · trend -0.16 |
-| 🟢🟢 Strong Buy | +0.90 | **MRVL**<br><small>Marvell Technology</small> | 160.80 USD | +83% | +2.0% | +52% | -18% | 50 | -0.12 | 2.8% → 2.9% | – | momentum +0.20 · analyst α +0.15 · ⚠️ rich valuation |
-| 🟢 Buy | +0.71 | **TSM**<br><small>TSMC</small> | 348.84 USD | +58% | -3.1% | +15% | -13% | 48 | +0.58 | 3.8% → 4.2% | – | quality +0.28 · analyst α -0.12 |
-| 🟢 Buy | +0.44 | **ASX**<br><small>ASE Technology</small> | 30.98 USD | +65% | -0.9% | +92% | -12% | 45 | -0.68 | 1.2% → 2.0% | ADD 211 | momentum +0.41 · quality -0.28 · ⚠️ rich valuation |
-| 🟢 Buy | +0.37 | **Advantest**<br><small>6857.T</small> | 26,690 JPY | +60% | -3.5% | +18% | -10% | 45 | +0.33 | 2.0% → 1.2% | – | quality +0.16 · analyst α -0.15 · ⚠️ rich valuation |
-| 🟢 Buy | +0.34 | **ASML**<br><small>ASML Holding</small> | 1,345.50 USD | +56% | -4.2% | +23% | -15% | 47 | +0.42 | 2.5% → 1.9% | TRIM 3 | analyst α -0.19 · quality +0.18 |
-| 🟢 Buy | +0.26 | **LRCX**<br><small>Lam Research</small> | 179.21 USD | +109% | +9.1% | +5% | -36% | 42 | +0.02 | 2.0% → 1.2% | TRIM 39 | analyst α +0.41 · trend -0.21 |
+| 🟢🟢 Strong Buy | +3.01 | **MU**<br><small>Micron Technology</small> | 760.88 USD | +100% | +6.3% | +110% | -6% | 50 | +0.12 | 8.5% → 9.1% | – | momentum +0.53 · analyst α +0.23 · ⚠️ cycle-peak P/E |
+| 🟢🟢 Strong Buy | +2.02 | **SK hynix**<br><small>000660.KS</small> | 1,183,000 KRW | – | +0.0% | +90% | -23% | 47 | +0.62 | 5.2% → 5.9% | – | momentum +0.35 · quality +0.33 · ⚠️ cycle-peak P/E, high σ(e) |
+| 🟢🟢 Strong Buy | +1.34 | **NVDA**<br><small>NVIDIA</small> | 141.83 USD | +131% | +14.1% | -18% | -28% | 47 | +0.47 | 6.7% → 6.5% | – | analyst α +0.66 · momentum -0.35 |
+| 🟢🟢 Strong Buy | +1.16 | **AMAT**<br><small>Applied Materials</small> | 297.59 USD | +115% | +10.7% | +20% | -33% | 42 | +0.03 | 5.2% → 4.8% | – | analyst α +0.48 · trend -0.16 |
+| 🟢🟢 Strong Buy | +0.90 | **MRVL**<br><small>Marvell Technology</small> | 160.80 USD | +83% | +2.0% | +52% | -18% | 50 | -0.12 | 2.8% → 2.8% | – | momentum +0.20 · analyst α +0.15 · ⚠️ rich valuation |
+| 🟢 Buy | +0.70 | **TSM**<br><small>TSMC</small> | 348.84 USD | +58% | -3.1% | +15% | -13% | 48 | +0.58 | 3.8% → 4.1% | – | quality +0.28 · analyst α -0.12 |
+| 🟢 Buy | +0.57 | **Advantest**<br><small>6857.T</small> | 26,690 JPY | +60% | -3.5% | +28% | -10% | 45 | +0.33 | 2.0% → 1.9% | – | quality +0.16 · analyst α -0.15 · ⚠️ rich valuation |
+| 🟢 Buy | +0.44 | **ASX**<br><small>ASE Technology</small> | 30.98 USD | +65% | -0.9% | +92% | -12% | 45 | -0.68 | 1.2% → 2.0% | ADD 202 | momentum +0.41 · quality -0.28 · ⚠️ rich valuation |
+| 🟢 Buy | +0.28 | **Tokyo Electron**<br><small>8035.T</small> | 8,027 JPY | +90% | +4.5% | +33% | -23% | 44 | -0.28 | 1.8% → 1.2% | TRIM 100 | analyst α +0.19 · quality -0.18 |
+| 🟢 Buy | +0.25 | **LRCX**<br><small>Lam Research</small> | 179.21 USD | +109% | +9.1% | +5% | -36% | 42 | +0.02 | 2.0% → 1.2% | TRIM 40 | analyst α +0.41 · trend -0.21 |
 | ⚪ Hold | +0.23 | **Samsung**<br><small>005930.KS</small> | 184,600 KRW | – | +0.0% | +68% | -23% | 48 | -0.26 | 7.7% → 7.7% | – | momentum +0.26 · quality -0.16 · ⚠️ cycle-peak P/E |
-| ⚪ Hold | +0.21 | **Tokyo Electron**<br><small>8035.T</small> | 8,027 JPY | +90% | +4.5% | +23% | -23% | 44 | -0.28 | 1.8% → 1.8% | – | analyst α +0.19 · quality -0.18 |
-| ⚪ Hold | +0.07 | **KLAC**<br><small>KLA Corp</small> | 138.60 USD | +69% | -0.7% | +6% | -23% | 46 | +0.51 | 1.6% → 1.6% | – | quality +0.24 · momentum -0.10 |
-| ⚪ Hold | +0.00 | **Infineon**<br><small>IFX.DE</small> | 49.28 EUR | +76% | +0.4% | +9% | -15% | 56 | -0.04 | 4.6% → 4.6% | – | momentum -0.05 · analyst α +0.05 |
+| ⚪ Hold | +0.20 | **ASML**<br><small>ASML Holding</small> | 1,345.50 USD | +56% | -4.2% | +23% | -15% | 47 | +0.42 | 2.5% → 2.5% | – | analyst α -0.19 · quality +0.18 |
+| ⚪ Hold | +0.06 | **KLAC**<br><small>KLA Corp</small> | 138.60 USD | +69% | -0.7% | +6% | -23% | 46 | +0.51 | 1.6% → 1.6% | – | quality +0.24 · momentum -0.10 |
+| ⚪ Hold | +0.00 | **Infineon**<br><small>IFX.DE</small> | 49.28 EUR | +76% | +0.4% | +9% | -15% | 56 | -0.04 | 4.5% → 4.5% | – | momentum -0.05 · analyst α +0.05 |
 | ⚪ Hold | -0.01 | **INTC**<br><small>Intel</small> | 57.08 USD | +104% | +7.3% | +51% | -36% | 46 | -0.62 | 2.0% → 2.0% | – | analyst α +0.31 · trend -0.25 · ⚠️ rich valuation, high σ(e) |
 | ⚪ Hold | -0.04 | **ASMI**<br><small>ASM.AS</small> | 623.20 EUR | +81% | +1.9% | +14% | -22% | 45 | -0.10 | 0.0% → 0.0% | – | analyst α +0.08 · quality -0.06 |
-| ⚪ Hold | -0.22 | **AMD**<br><small>Advanced Micro Devices</small> | 481.12 USD | +29% | -11.7% | +89% | +5% | 52 | -0.15 | 2.2% → 2.2% | – | analyst α -0.48 · momentum +0.30 |
+| ⚪ Hold | -0.21 | **AMD**<br><small>Advanced Micro Devices</small> | 481.12 USD | +29% | -11.7% | +89% | +5% | 52 | -0.15 | 2.2% → 2.2% | – | analyst α -0.48 · momentum +0.30 |
 | 🔴 Sell | -0.32 | **TER**<br><small>Teradyne</small> | 220.45 USD | +103% | +7.4% | +7% | -35% | 44 | -0.31 | 0.0% → 0.0% | – | analyst α +0.36 · quality -0.21 |
-| 🔴 Sell | -0.41 | **GFS**<br><small>GlobalFoundries</small> | 37.66 USD | +102% | +7.2% | +2% | -30% | 47 | -0.21 | 0.0% → 0.0% | – | analyst α +0.27 · momentum -0.14 |
+| 🔴 Sell | -0.40 | **GFS**<br><small>GlobalFoundries</small> | 37.66 USD | +102% | +7.2% | +2% | -30% | 47 | -0.21 | 0.0% → 0.0% | – | analyst α +0.27 · momentum -0.14 |
 | 🔴 Sell | -0.46 | **ARM**<br><small>Arm Holdings</small> | 184.76 USD | +56% | -6.0% | +45% | -23% | 52 | +0.04 | 0.0% → 0.0% | – | analyst α -0.23 · momentum +0.12 · ⚠️ rich valuation, high σ(e) |
-| 🔴 Sell | -0.60 | **Disco**<br><small>6146.T</small> | 45,590 JPY | +79% | +2.0% | -14% | -26% | 49 | +0.06 | 0.0% → 0.0% | – | momentum -0.26 · analyst α +0.12 |
-| 🔴 Sell | -0.67 | **AVGO**<br><small>Broadcom</small> | 398.35 USD | +33% | -9.5% | -14% | +8% | 66 | +0.26 | 0.0% → 0.0% | – | analyst α -0.41 · trend +0.32 |
-| 🔴🔴 Strong Sell | -0.83 | **ENTG**<br><small>Entegris</small> | 143.91 USD | +20% | -12.8% | +51% | +1% | 48 | -0.02 | 0.0% → 0.0% | – | analyst α -0.55 · trend +0.18 |
-| 🔴🔴 Strong Sell | -0.86 | **QCOM**<br><small>Qualcomm</small> | 164.96 USD | +18% | -13.3% | -2% | -4% | 52 | +0.70 | 0.0% → 0.0% | – | analyst α -0.66 · quality +0.43 |
-| 🔴🔴 Strong Sell | -0.92 | **TXN**<br><small>Texas Instruments</small> | 293.70 USD | +11% | -14.8% | +56% | +8% | 54 | +0.24 | 0.0% → 0.0% | – | analyst α -0.85 · trend +0.25 |
-| 🔴🔴 Strong Sell | -0.97 | **CDNS**<br><small>Cadence Design Systems</small> | 279.51 USD | +45% | -6.4% | -7% | -15% | 39 | +0.31 | 0.0% → 0.0% | – | analyst α -0.27 · momentum -0.20 |
-| 🔴🔴 Strong Sell | -0.99 | **AMKR**<br><small>Amkor Technology</small> | 30.58 USD | +150% | +18.9% | -22% | -44% | 43 | -1.00 | 0.0% → 0.0% | – | analyst α +0.85 · quality -0.43 |
-| 🔴🔴 Strong Sell | -1.03 | **Shin-Etsu**<br><small>4063.T</small> | 5,482 JPY | +42% | -7.1% | +21% | -14% | 43 | -0.20 | 0.0% → 0.0% | – | analyst α -0.31 · quality -0.11 |
-| 🔴🔴 Strong Sell | -1.38 | **SNPS**<br><small>Synopsys</small> | 425.69 USD | +34% | -9.3% | -15% | -3% | 46 | +0.14 | 0.0% → 0.0% | – | analyst α -0.36 · momentum -0.30 |
-| 🔴🔴 Strong Sell | -1.43 | **SMIC**<br><small>0981.HK</small> | 44.04 HKD | +118% | +12.5% | -29% | -30% | 33 | -0.99 | 0.0% → 0.0% | – | analyst α +0.55 · momentum -0.53 |
+| 🔴 Sell | -0.48 | **Disco**<br><small>6146.T</small> | 45,590 JPY | +79% | +2.0% | -8% | -26% | 49 | +0.06 | 0.0% → 0.0% | – | momentum -0.23 · analyst α +0.12 |
+| 🔴🔴 Strong Sell | -0.77 | **AVGO**<br><small>Broadcom</small> | 398.35 USD | +33% | -9.5% | -14% | +8% | 66 | +0.26 | 0.0% → 0.0% | – | analyst α -0.41 · trend +0.32 |
+| 🔴🔴 Strong Sell | -0.82 | **ENTG**<br><small>Entegris</small> | 143.91 USD | +20% | -12.8% | +51% | +1% | 48 | -0.02 | 0.0% → 0.0% | – | analyst α -0.55 · trend +0.18 |
+| 🔴🔴 Strong Sell | -0.85 | **QCOM**<br><small>Qualcomm</small> | 164.96 USD | +18% | -13.3% | -2% | -4% | 52 | +0.70 | 0.0% → 0.0% | – | analyst α -0.66 · quality +0.43 |
+| 🔴🔴 Strong Sell | -0.91 | **TXN**<br><small>Texas Instruments</small> | 293.70 USD | +11% | -14.8% | +56% | +8% | 54 | +0.24 | 0.0% → 0.0% | – | analyst α -0.85 · trend +0.25 |
+| 🔴🔴 Strong Sell | -0.96 | **CDNS**<br><small>Cadence Design Systems</small> | 279.51 USD | +45% | -6.4% | -7% | -15% | 39 | +0.31 | 0.0% → 0.0% | – | analyst α -0.27 · momentum -0.20 |
+| 🔴🔴 Strong Sell | -0.98 | **AMKR**<br><small>Amkor Technology</small> | 30.58 USD | +150% | +18.9% | -22% | -44% | 43 | -1.00 | 0.0% → 0.0% | – | analyst α +0.85 · quality -0.43 |
+| 🔴🔴 Strong Sell | -1.15 | **Shin-Etsu**<br><small>4063.T</small> | 5,482 JPY | +42% | -7.1% | +18% | -14% | 43 | -0.20 | 0.0% → 0.0% | – | analyst α -0.31 · quality -0.11 |
+| 🔴🔴 Strong Sell | -1.37 | **SNPS**<br><small>Synopsys</small> | 425.69 USD | +34% | -9.3% | -15% | -3% | 46 | +0.14 | 0.0% → 0.0% | – | analyst α -0.36 · momentum -0.30 |
+| 🔴🔴 Strong Sell | -1.42 | **SMIC**<br><small>0981.HK</small> | 44.04 HKD | +118% | +12.5% | -29% | -30% | 33 | -0.99 | 0.0% → 0.0% | – | analyst α +0.55 · momentum -0.53 |
 
 </div>
 
@@ -80,43 +80,43 @@ Sorted by score. **Weight** = current → target share of NAV. **Key drivers** =
 
 Click a name to expand the full reasoning behind its rating and quantity.
 
-??? success "MU (MU) — 🟢🟢 Strong Buy, score +3.03"
-    Within rebalance band of target 9.3%: no trade. Analyst target 1,520.02 USD vs 760.88 USD (+100%, 46 analysts); de-biased α +6.3% vs CAPM hurdle 14.0%. Downtrend -6% vs 200-day avg; 12-1 mom +110%; RSI 50. Quality z +0.12 (ROE 17%). ⚠️ cyclical-peak risk: fwd P/E 5.2 (ch.17-18).
+??? success "MU (MU) — 🟢🟢 Strong Buy, score +3.01"
+    Within rebalance band of target 9.1%: no trade. Analyst target 1,520.02 USD vs 760.88 USD (+100%, 46 analysts); de-biased α +6.3% vs CAPM hurdle 14.0%. Downtrend -6% vs 200-day avg; 12-1 mom +110%; RSI 50. Quality z +0.12 (ROE 17%). ⚠️ cyclical-peak risk: fwd P/E 5.2 (ch.17-18).
 
-??? success "SK hynix (000660.KS) — 🟢🟢 Strong Buy, score +2.04"
-    Within rebalance band of target 6.0%: no trade. No reliable analyst target: α set to 0. Downtrend -23% vs 200-day avg; 12-1 mom +90%; RSI 47. Quality z +0.62 (ROE 44%). ⚠️ cyclical-peak risk: fwd P/E 3.9 (ch.17-18); high firm-specific risk σ(e) 60% → smaller size.
+??? success "SK hynix (000660.KS) — 🟢🟢 Strong Buy, score +2.02"
+    Within rebalance band of target 5.9%: no trade. No reliable analyst target: α set to 0. Downtrend -23% vs 200-day avg; 12-1 mom +90%; RSI 47. Quality z +0.62 (ROE 44%). ⚠️ cyclical-peak risk: fwd P/E 3.9 (ch.17-18); high firm-specific risk σ(e) 60% → smaller size.
 
-??? success "NVDA (NVDA) — 🟢🟢 Strong Buy, score +1.35"
-    Within rebalance band of target 6.6%: no trade. Analyst target 327.70 USD vs 141.83 USD (+131%, 59 analysts); de-biased α +14.1% vs CAPM hurdle 13.9%. Downtrend -28% vs 200-day avg; 12-1 mom -18%; RSI 47. Quality z +0.47 (ROE 101%).
+??? success "NVDA (NVDA) — 🟢🟢 Strong Buy, score +1.34"
+    Within rebalance band of target 6.5%: no trade. Analyst target 327.70 USD vs 141.83 USD (+131%, 59 analysts); de-biased α +14.1% vs CAPM hurdle 13.9%. Downtrend -28% vs 200-day avg; 12-1 mom -18%; RSI 47. Quality z +0.47 (ROE 101%).
 
-??? success "AMAT (AMAT) — 🟢🟢 Strong Buy, score +1.17"
-    Within rebalance band of target 4.9%: no trade. Analyst target 638.94 USD vs 297.59 USD (+115%, 36 analysts); de-biased α +10.7% vs CAPM hurdle 11.6%. Downtrend -33% vs 200-day avg; 12-1 mom +20%; RSI 42. Quality z +0.03 (ROE 36%).
+??? success "AMAT (AMAT) — 🟢🟢 Strong Buy, score +1.16"
+    Within rebalance band of target 4.8%: no trade. Analyst target 638.94 USD vs 297.59 USD (+115%, 36 analysts); de-biased α +10.7% vs CAPM hurdle 11.6%. Downtrend -33% vs 200-day avg; 12-1 mom +20%; RSI 42. Quality z +0.03 (ROE 36%).
 
 ??? success "MRVL (MRVL) — 🟢🟢 Strong Buy, score +0.90"
-    Within rebalance band of target 2.9%: no trade. Analyst target 293.88 USD vs 160.80 USD (+83%, 43 analysts); de-biased α +2.0% vs CAPM hurdle 14.1%. Downtrend -18% vs 200-day avg; 12-1 mom +52%; RSI 50. Quality z -0.12 (ROE 19%). ⚠️ price implies 78% stage-1 growth (reverse DCF).
+    Within rebalance band of target 2.8%: no trade. Analyst target 293.88 USD vs 160.80 USD (+83%, 43 analysts); de-biased α +2.0% vs CAPM hurdle 14.1%. Downtrend -18% vs 200-day avg; 12-1 mom +52%; RSI 50. Quality z -0.12 (ROE 19%). ⚠️ price implies 78% stage-1 growth (reverse DCF).
 
-??? success "TSM (TSM) — 🟢 Buy, score +0.71"
-    Within rebalance band of target 4.2%: no trade. Analyst target 552.26 USD vs 348.84 USD (+58%, 20 analysts); de-biased α -3.1% vs CAPM hurdle 10.8%. Downtrend -13% vs 200-day avg; 12-1 mom +15%; RSI 48. Quality z +0.58 (ROE 35%).
+??? success "TSM (TSM) — 🟢 Buy, score +0.70"
+    Within rebalance band of target 4.1%: no trade. Analyst target 552.26 USD vs 348.84 USD (+58%, 20 analysts); de-biased α -3.1% vs CAPM hurdle 10.8%. Downtrend -13% vs 200-day avg; 12-1 mom +15%; RSI 48. Quality z +0.58 (ROE 35%).
+
+??? success "Advantest (6857.T) — 🟢 Buy, score +0.57"
+    Within rebalance band of target 1.9%: no trade. Analyst target 42,686 JPY vs 26,690 JPY (+60%, 21 analysts); de-biased α -3.5% vs CAPM hurdle 13.4%. Downtrend -10% vs 200-day avg; 12-1 mom +28%; RSI 45. Quality z +0.33 (ROE 58%). ⚠️ price implies 82% stage-1 growth (reverse DCF).
 
 ??? success "ASX (ASX) — 🟢 Buy, score +0.44"
-    **ADD 211 sh** → target 2.0% of NAV (sized ∝ score ÷ σ(e), cap 10%). Analyst target 51.00 USD vs 30.98 USD (+65%, 1 analysts); de-biased α -0.9% vs CAPM hurdle 11.9%. Downtrend -12% vs 200-day avg; 12-1 mom +92%; RSI 45. Quality z -0.68 (ROE 12%). ⚠️ price implies 69% stage-1 growth (reverse DCF).
+    **ADD 202 sh** → target 2.0% of NAV (sized ∝ score ÷ σ(e), cap 10%). Analyst target 51.00 USD vs 30.98 USD (+65%, 1 analysts); de-biased α -0.9% vs CAPM hurdle 11.9%. Downtrend -12% vs 200-day avg; 12-1 mom +92%; RSI 45. Quality z -0.68 (ROE 12%). ⚠️ price implies 69% stage-1 growth (reverse DCF).
 
-??? success "Advantest (6857.T) — 🟢 Buy, score +0.37"
-    Within rebalance band of target 1.2%: no trade. Analyst target 42,686 JPY vs 26,690 JPY (+60%, 21 analysts); de-biased α -3.5% vs CAPM hurdle 13.4%. Downtrend -10% vs 200-day avg; 12-1 mom +18%; RSI 45. Quality z +0.33 (ROE 58%). ⚠️ price implies 82% stage-1 growth (reverse DCF).
+??? success "Tokyo Electron (8035.T) — 🟢 Buy, score +0.28"
+    **TRIM 100 sh** → target 1.2% of NAV (sized ∝ score ÷ σ(e), cap 10%). Analyst target 15,275 JPY vs 8,027 JPY (+90%, 23 analysts); de-biased α +4.5% vs CAPM hurdle 12.8%. Downtrend -23% vs 200-day avg; 12-1 mom +33%; RSI 44. Quality z -0.28 (ROE 29%).
 
-??? success "ASML (ASML) — 🟢 Buy, score +0.34"
-    **TRIM 3 sh** → target 1.9% of NAV (sized ∝ score ÷ σ(e), cap 10%). Analyst target 2,096.77 USD vs 1,345.50 USD (+56%, 16 analysts); de-biased α -4.2% vs CAPM hurdle 12.3%. Downtrend -15% vs 200-day avg; 12-1 mom +23%; RSI 47. Quality z +0.42 (ROE 50%).
-
-??? success "LRCX (LRCX) — 🟢 Buy, score +0.26"
-    **TRIM 39 sh** → target 1.2% of NAV (sized ∝ score ÷ σ(e), cap 10%). Analyst target 375.06 USD vs 179.21 USD (+109%, 31 analysts); de-biased α +9.1% vs CAPM hurdle 12.6%. Downtrend -36% vs 200-day avg; 12-1 mom +5%; RSI 42. Quality z +0.02 (ROE 65%).
+??? success "LRCX (LRCX) — 🟢 Buy, score +0.25"
+    **TRIM 40 sh** → target 1.2% of NAV (sized ∝ score ÷ σ(e), cap 10%). Analyst target 375.06 USD vs 179.21 USD (+109%, 31 analysts); de-biased α +9.1% vs CAPM hurdle 12.6%. Downtrend -36% vs 200-day avg; 12-1 mom +5%; RSI 42. Quality z +0.02 (ROE 65%).
 
 ??? note "Samsung (005930.KS) — ⚪ Hold, score +0.23"
     Hold zone: keep any existing position, no new money. No reliable analyst target: α set to 0. Downtrend -23% vs 200-day avg; 12-1 mom +68%; RSI 48. Quality z -0.26 (ROE 11%). ⚠️ cyclical-peak risk: fwd P/E 3.9 (ch.17-18).
 
-??? note "Tokyo Electron (8035.T) — ⚪ Hold, score +0.21"
-    Hold zone: keep any existing position, no new money. Analyst target 15,275 JPY vs 8,027 JPY (+90%, 23 analysts); de-biased α +4.5% vs CAPM hurdle 12.8%. Downtrend -23% vs 200-day avg; 12-1 mom +23%; RSI 44. Quality z -0.28 (ROE 29%).
+??? note "ASML (ASML) — ⚪ Hold, score +0.20"
+    Hold zone: keep any existing position, no new money. Analyst target 2,096.77 USD vs 1,345.50 USD (+56%, 16 analysts); de-biased α -4.2% vs CAPM hurdle 12.3%. Downtrend -15% vs 200-day avg; 12-1 mom +23%; RSI 47. Quality z +0.42 (ROE 50%).
 
-??? note "KLAC (KLAC) — ⚪ Hold, score +0.07"
+??? note "KLAC (KLAC) — ⚪ Hold, score +0.06"
     Hold zone: keep any existing position, no new money. Analyst target 233.77 USD vs 138.60 USD (+69%, 26 analysts); de-biased α -0.7% vs CAPM hurdle 11.1%. Downtrend -23% vs 200-day avg; 12-1 mom +6%; RSI 46. Quality z +0.51 (ROE 87%).
 
 ??? note "Infineon (IFX.DE) — ⚪ Hold, score +0.00"
@@ -128,46 +128,46 @@ Click a name to expand the full reasoning behind its rating and quantity.
 ??? note "ASMI (ASM.AS) — ⚪ Hold, score -0.04"
     Hold zone: not owned, no entry. Analyst target 1,128.53 EUR vs 623.20 EUR (+81%, 19 analysts); de-biased α +1.9% vs CAPM hurdle 13.2%. Downtrend -22% vs 200-day avg; 12-1 mom +14%; RSI 45. Quality z -0.10 (ROE 19%).
 
-??? note "AMD (AMD) — ⚪ Hold, score -0.22"
+??? note "AMD (AMD) — ⚪ Hold, score -0.21"
     Hold zone: keep any existing position, no new money. Analyst target 619.51 USD vs 481.12 USD (+29%, 50 analysts); de-biased α -11.7% vs CAPM hurdle 14.9%. Uptrend +5% vs 200-day avg; 12-1 mom +89%; RSI 52. Quality z -0.15 (ROE 7%).
 
 ??? failure "TER (TER) — 🔴 Sell, score -0.32"
     Avoid: not owned. Analyst target 446.47 USD vs 220.45 USD (+103%, 15 analysts); de-biased α +7.4% vs CAPM hurdle 12.3%. Downtrend -35% vs 200-day avg; 12-1 mom +7%; RSI 44. Quality z -0.31 (ROE 20%).
 
-??? failure "GFS (GFS) — 🔴 Sell, score -0.41"
+??? failure "GFS (GFS) — 🔴 Sell, score -0.40"
     Avoid: not owned. Analyst target 76.00 USD vs 37.66 USD (+102%, 22 analysts); de-biased α +7.2% vs CAPM hurdle 12.4%. Downtrend -30% vs 200-day avg; 12-1 mom +2%; RSI 47. Quality z -0.21 (ROE 8%).
 
 ??? failure "ARM (ARM) — 🔴 Sell, score -0.46"
     Avoid: not owned. Analyst target 288.70 USD vs 184.76 USD (+56%, 40 analysts); de-biased α -6.0% vs CAPM hurdle 19.6%. Downtrend -23% vs 200-day avg; 12-1 mom +45%; RSI 52. Quality z +0.04 (ROE 12%). ⚠️ price implies 113% stage-1 growth (reverse DCF); high firm-specific risk σ(e) 78% → smaller size.
 
-??? failure "Disco (6146.T) — 🔴 Sell, score -0.60"
-    Avoid: not owned. Analyst target 81,730 JPY vs 45,590 JPY (+79%, 20 analysts); de-biased α +2.0% vs CAPM hurdle 11.5%. Downtrend -26% vs 200-day avg; 12-1 mom -14%; RSI 49. Quality z +0.06 (ROE 25%).
+??? failure "Disco (6146.T) — 🔴 Sell, score -0.48"
+    Avoid: not owned. Analyst target 81,730 JPY vs 45,590 JPY (+79%, 20 analysts); de-biased α +2.0% vs CAPM hurdle 11.5%. Downtrend -26% vs 200-day avg; 12-1 mom -8%; RSI 49. Quality z +0.06 (ROE 25%).
 
-??? failure "AVGO (AVGO) — 🔴 Sell, score -0.67"
+??? failure "AVGO (AVGO) — 🔴🔴 Strong Sell, score -0.77"
     Avoid: not owned. Analyst target 531.31 USD vs 398.35 USD (+33%, 47 analysts); de-biased α -9.5% vs CAPM hurdle 11.2%. Uptrend +8% vs 200-day avg; 12-1 mom -14%; RSI 66. Quality z +0.26 (ROE 31%).
 
-??? failure "ENTG (ENTG) — 🔴🔴 Strong Sell, score -0.83"
+??? failure "ENTG (ENTG) — 🔴🔴 Strong Sell, score -0.82"
     Avoid: not owned. Analyst target 173.36 USD vs 143.91 USD (+20%, 11 analysts); de-biased α -12.8% vs CAPM hurdle 11.0%. Uptrend +1% vs 200-day avg; 12-1 mom +51%; RSI 48. Quality z -0.02 (ROE 6%).
 
-??? failure "QCOM (QCOM) — 🔴🔴 Strong Sell, score -0.86"
+??? failure "QCOM (QCOM) — 🔴🔴 Strong Sell, score -0.85"
     Avoid: not owned. Analyst target 194.13 USD vs 164.96 USD (+18%, 30 analysts); de-biased α -13.3% vs CAPM hurdle 11.9%. Downtrend -4% vs 200-day avg; 12-1 mom -2%; RSI 52. Quality z +0.70 (ROE 23%).
 
-??? failure "TXN (TXN) — 🔴🔴 Strong Sell, score -0.92"
+??? failure "TXN (TXN) — 🔴🔴 Strong Sell, score -0.91"
     Avoid: not owned. Analyst target 324.71 USD vs 293.70 USD (+11%, 31 analysts); de-biased α -14.8% vs CAPM hurdle 10.8%. Uptrend +8% vs 200-day avg; 12-1 mom +56%; RSI 54. Quality z +0.24 (ROE 30%).
 
-??? failure "CDNS (CDNS) — 🔴🔴 Strong Sell, score -0.97"
+??? failure "CDNS (CDNS) — 🔴🔴 Strong Sell, score -0.96"
     Avoid: not owned. Analyst target 405.47 USD vs 279.51 USD (+45%, 26 analysts); de-biased α -6.4% vs CAPM hurdle 10.0%. Downtrend -15% vs 200-day avg; 12-1 mom -7%; RSI 39. Quality z +0.31 (ROE 22%).
 
-??? failure "AMKR (AMKR) — 🔴🔴 Strong Sell, score -0.99"
+??? failure "AMKR (AMKR) — 🔴🔴 Strong Sell, score -0.98"
     Avoid: not owned. Analyst target 76.40 USD vs 30.58 USD (+150%, 10 analysts); de-biased α +18.9% vs CAPM hurdle 14.0%. Downtrend -44% vs 200-day avg; 12-1 mom -22%; RSI 43. Quality z -1.00 (ROE 9%).
 
-??? failure "Shin-Etsu (4063.T) — 🔴🔴 Strong Sell, score -1.03"
-    Avoid: not owned. Analyst target 7,763 JPY vs 5,482 JPY (+42%, 17 analysts); de-biased α -7.1% vs CAPM hurdle 10.8%. Downtrend -14% vs 200-day avg; 12-1 mom +21%; RSI 43. Quality z -0.20 (ROE 10%).
+??? failure "Shin-Etsu (4063.T) — 🔴🔴 Strong Sell, score -1.15"
+    Avoid: not owned. Analyst target 7,763 JPY vs 5,482 JPY (+42%, 17 analysts); de-biased α -7.1% vs CAPM hurdle 10.8%. Downtrend -14% vs 200-day avg; 12-1 mom +18%; RSI 43. Quality z -0.20 (ROE 10%).
 
-??? failure "SNPS (SNPS) — 🔴🔴 Strong Sell, score -1.38"
+??? failure "SNPS (SNPS) — 🔴🔴 Strong Sell, score -1.37"
     Avoid: not owned. Analyst target 569.78 USD vs 425.69 USD (+34%, 26 analysts); de-biased α -9.3% vs CAPM hurdle 10.3%. Downtrend -3% vs 200-day avg; 12-1 mom -15%; RSI 46. Quality z +0.14 (ROE 7%).
 
-??? failure "SMIC (0981.HK) — 🔴🔴 Strong Sell, score -1.43"
+??? failure "SMIC (0981.HK) — 🔴🔴 Strong Sell, score -1.42"
     Avoid: not owned. Analyst target 95.99 HKD vs 44.04 HKD (+118%, 21 analysts); de-biased α +12.5% vs CAPM hurdle 7.3%. Downtrend -30% vs 200-day avg; 12-1 mom -29%; RSI 33. Quality z -0.99 (ROE 3%).
 
 ## Current holdings
@@ -175,19 +175,19 @@ Click a name to expand the full reasoning behind its rating and quantity.
 | Ticker | Company | Shares | Price | Value (USD) | Weight | Rating |
 |---|---|---|---|---|---|---|
 | MU | Micron Technology | 92 | 760.88 USD | $70,001 | 8.5% | Strong Buy |
-| 005930.KS | Samsung Electronics | 458 | 184,600 KRW | $63,377 | 7.7% | Hold |
+| 005930.KS | Samsung Electronics | 458 | 184,600 KRW | $63,436 | 7.7% | Hold |
 | NVDA | NVIDIA | 387 | 141.83 USD | $54,888 | 6.7% | Strong Buy |
-| 000660.KS | SK hynix | 48 | 1,183,000 KRW | $42,566 | 5.2% | Strong Buy |
+| 000660.KS | SK hynix | 48 | 1,183,000 KRW | $42,606 | 5.2% | Strong Buy |
 | AMAT | Applied Materials | 142 | 297.59 USD | $42,258 | 5.2% | Strong Buy |
-| IFX.DE | Infineon Technologies | 706 | 49.28 EUR | $37,286 | 4.6% | Hold |
+| IFX.DE | Infineon Technologies | 706 | 49.28 EUR | $37,246 | 4.5% | Hold |
 | TSM | TSMC | 89 | 348.84 USD | $31,047 | 3.8% | Buy |
 | MRVL | Marvell Technology | 143 | 160.80 USD | $22,994 | 2.8% | Strong Buy |
-| ASML | ASML Holding | 15 | 1,345.50 USD | $20,182 | 2.5% | Buy |
+| ASML | ASML Holding | 15 | 1,345.50 USD | $20,182 | 2.5% | Hold |
 | AMD | Advanced Micro Devices | 37 | 481.12 USD | $17,801 | 2.2% | Hold |
 | LRCX | Lam Research | 93 | 179.21 USD | $16,667 | 2.0% | Buy |
 | 6857.T | Advantest | 100 | 26,690 JPY | $16,496 | 2.0% | Buy |
 | INTC | Intel | 285 | 57.08 USD | $16,268 | 2.0% | Hold |
-| 8035.T | Tokyo Electron | 300 | 8,027 JPY | $14,883 | 1.8% | Hold |
+| 8035.T | Tokyo Electron | 300 | 8,027 JPY | $14,883 | 1.8% | Buy |
 | KLAC | KLA Corp | 92 | 138.60 USD | $12,751 | 1.6% | Hold |
 | ASX | ASE Technology | 326 | 30.98 USD | $10,099 | 1.2% | Buy |
 
