@@ -8,8 +8,8 @@ hide:
 !!! danger "Model output, not investment advice"
     These are **rule-based signals for a paper (simulated) portfolio**, generated automatically from public, possibly delayed data. They do not account for your objectives, taxes, liquidity or risk tolerance, and they can be wrong. Nothing here is a recommendation to buy or sell securities. Consult a licensed adviser before investing.
 
-**Last updated:** 2027-01-01 08:21 UTC (Fri Jan 01, 03:21 AM ET) · refreshes hourly · weekly model inputs as of 2026-10-02
-**Markets:** NYSE/Nasdaq 🔴 closed (Fri 03:21) · Tokyo 🔴 closed (Fri 17:21) · Korea 🔴 closed (Fri 17:21) · Hong Kong 🔴 closed (Fri 16:21) · Xetra 🔴 closed (Fri 09:21) · Euronext Amsterdam 🔴 closed (Fri 09:21)
+**Last updated:** 2027-01-01 17:26 UTC (Fri Jan 01, 12:26 PM ET) · refreshes hourly · weekly model inputs as of 2026-10-02
+**Markets:** NYSE/Nasdaq 🔴 closed (Fri 12:26) · Tokyo 🔴 closed (Sat 02:26) · Korea 🔴 closed (Sat 02:26) · Hong Kong 🔴 closed (Sat 01:26) · Xetra 🔴 closed (Fri 18:26) · Euronext Amsterdam 🔴 closed (Fri 18:26)
 
 ## Portfolio snapshot
 
